@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currículo - Luiz Gustavo Emídio da Silva</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+        
+        .glass-card {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+        }
+        
+        .profile-img {
+            transition: all 0.3s ease;
+        }
+        
+        .profile-img:hover {
+            transform: scale(1.05);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+        }
+        
+        .contact-btn {
+            transition: all 0.3s ease;
+        }
+        
+        .contact-btn:hover {
+            transform: translateY(-2px);
+        }
+        
+        .section-title {
+            position: relative;
+        }
+        
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -8px;
+            left: 0;
+            width: 50px;
+            height: 3px;
+            background: linear-gradient(90deg, #667eea, #764ba2);
+            border-radius: 2px;
+        }
+        
+        .print-btn {
+            transition: all 0.3s ease;
+        }
+        
+        .print-btn:hover {
+            transform: rotate(-5deg);
+        }
+        
+        @media print {
+            body {
+                background: white !important;
+            }
+            .glass-card {
+                background: white !important;
+                box-shadow: none !important;
+                border: none !important;
+            }
+            .no-print {
+                display: none !important;
+            }
+        }
+    </style>
+</head>
+<body class="min-h-screen flex items-center justify-center p-4 py-8">
+    <div class="glass-card w-full max-w-4xl p-6 md:p-8 lg:p-10 mx-4">
+        <!-- Header -->
+        <div class="text-center mb-8">
+            <div class="flex flex-col md:flex-row items-center justify-center gap-6 mb-6">
+                <div class="profile-img w-32 h-32 rounded-full bg-gradient-to-br from-blue-400 to-purple-600 flex items-center justify-center text-white text-4xl font-bold">
+                    LG
+                </div>
+                <div>
+                    <h1 class="text-3xl md:text-4xl font-bold text-gray-800 mb-2">Curriculum Vitae</h1>
+                    <p class="text-lg text-gray-600">Luiz Gustavo Emídio da Silva</p>
+                </div>
+            </div>
+            
+            <div class="flex flex-wrap justify-center gap-4 mb-6">
+                <a href="mailto:gustavobf2223@gmail.com" class="contact-btn bg-blue-500 hover:bg-blue-600 text-white px-6 py-2 rounded-full flex items-center gap-2">
+                    <i class="fas fa-envelope"></i>
+                    gustavobf2223@gmail.com
+                </a>
+                <button onclick="window.print()" class="print-btn bg-purple-500 hover:bg-purple-600 text-white px-6 py-2 rounded-full flex items-center gap-2">
+                    <i class="fas fa-print"></i>
+                    Imprimir
+                </button>
+            </div>
+        </div>
+
+        <!-- Carta de Apresentação -->
+        <div class="mb-8">
+            <h2 class="text-2xl font-semibold text-gray-800 mb-6 section-title">Carta de Apresentação</h2>
+            
+            <div class="space-y-4 text-gray-700 leading-relaxed">
+                <p><strong>21 de agosto de 2025</strong></p>
+                
+                <p><strong>Candidatura para o cargo de [Cargo] - Ref. [Número]</strong></p>
+                
+                <p><strong>[Local], [Data]</strong></p>
+                
+                <p class="mt-4">Ao setor de Recursos Humanos da <strong>[Empresa]</strong>,</p>
+                
+                <p>Estou entrando em contato para expressar meu interesse na vaga de <strong>[Cargo]</strong>, oferecida pela empresa, conforme anunciado no <strong>[Fonte]</strong>. Atualmente estou estudando <strong>[Curso profissional ou universitário]</strong> e gostaria de ter a oportunidade de fazer parte da equipe da <strong>[Empresa]</strong>, o que me permitiria colocar em prática o conhecimento adquirido em minha trajetória acadêmica.</p>
+                
+                <p>Meu perfil se encaixa na descrição do cargo, sobretudo pelas minhas habilidades de organização e boa gestão do tempo, que me permitem priorizar e executar tarefas em tempo hábil a fim de cumprir com as metas estabelecidas.</p>
+                
+                <p>Com um perfil dinâmico e colaborativo, me comprometo a realizar um trabalho de qualidade em busca da melhor solução para as solicitações da equipe e dos clientes.</p>
+                
+                <p>Por fim, agradeço desde já a oportunidade. Fico à disposição para comparecer em entrevista pessoal ou virtual com o intuito de apresentar mais detalhadamente minhas competências, descritas no currículo anexo a esta carta.</p>
+                
+                <div class="mt-8">
+                    <p>Atenciosamente,</p>
+                    <p class="font-semibold text-lg">Luiz Gustavo Emídio da Silva</p>
+                    <p>[Telefone]</p>
+                    <p class="text-blue-600">gustavobf2223@gmail.com</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Informações de Contato -->
+        <div class="mb-8">
+            <h2 class="text-2xl font-semibold text-gray-800 mb-6 section-title">Informações de Contato</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="flex items-center gap-4 p-4 bg-gray-50 rounded-lg">
+                    <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center text-blue-600">
+                        <i class="fas fa-envelope text-xl"></i>
+                    </div>
+                    <div>
+                        <p class="font-semibold">Email</p>
+                        <p class="text-gray-600">gustavobf2223@gmail.com</p>
+                    </div>
+                </div>
+                
+                <div class="flex items-center gap-4 p-4 bg-gray-50 rounded-lg">
+                    <div class="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center text-green-600">
+                        <i class="fas fa-phone text-xl"></i>
+                    </div>
+                    <div>
+                        <p class="font-semibold">Telefone</p>
+                        <p class="text-gray-600">[Telefone]</p>
+                    </div>
+                </div>
+                
+                <div class="flex items-center gap-4 p-4 bg-gray-50 rounded-lg">
+                    <div class="w-12 h-12 bg-purple-100 rounded-full flex items-center justify-center text-purple-600">
+                        <i class="fas fa-graduation-cap text-xl"></i>
+                    </div>
+                    <div>
+                        <p class="font-semibold">Formação</p>
+                        <p class="text-gray-600">[Curso profissional ou universitário]</p>
+                    </div>
+                </div>
+                
+                <div class="flex items-center gap-4 p-4 bg-gray-50 rounded-lg">
+                    <div class="w-12 h-12 bg-orange-100 rounded-full flex items-center justify-center text-orange-600">
+                        <i class="fas fa-briefcase text-xl"></i>
+                    </div>
+                    <div>
+                        <p class="font-semibold">Cargo Desejado</p>
+                        <p class="text-gray-600">[Cargo]</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <div class="border-t pt-6 mt-8 text-center text-gray-600">
+          
+            
+        </div>
+    </div>
+
+    <script>
+        // Função para preenchimento automático da data atual
+        function preencherDataAtual() {
+            const dataAtual = new Date();
+            const opcoes = { day: 'numeric', month: 'long', year: 'numeric' };
+            return dataAtual.toLocaleDateString('pt-BR', opcoes);
+        }
+        
+        // Aplicar data atual ao carregar a página
+        document.addEventListener('DOMContentLoaded', function() {
+            const elementosData = document.querySelectorAll('[data-preencher-data]');
+            elementosData.forEach(el => {
+                el.textContent = preencherDataAtual();
+            });
+        });
+    </script>
+</body>
+</html>
